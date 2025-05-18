@@ -4,7 +4,6 @@ SRCDIR = .
 OBJ_DIR = ../console/obj
 LIBDIR = ../console/obj
 
-#SRCS := $(wildcard $(SRCDIR)/*.c)
 SRCS := $(filter-out $(SRCDIR)/main.c, $(wildcard $(SRCDIR)/*.c))
 OBJS := $(patsubst $(SRCDIR)/%,$(OBJ_DIR)/%,$(SRCS:.c=.o))
 
